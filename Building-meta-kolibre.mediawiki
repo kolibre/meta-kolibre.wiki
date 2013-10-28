@@ -1,6 +1,8 @@
 = Running an Angstrom kolibre-image on RPI (Quick start)=
 
 ==Setting up the build environment==
+This setup has been tested on Debian Wheezy. But it will 
+probably work on all linux distributions supported by openembedded.
 
   #####################################################
   # Debian Wheezy dependencies                        #
