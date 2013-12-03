@@ -3,7 +3,7 @@ The Kolibre client is configured to mount the first partition on the sd-card and
 
 == Example config ==
 Store the following in a file called settings.ini on the boot partition on the sd-card to change runtime settings.
-
+ 
  [ServerSettings]
  
  # url to Daisy-Online service
