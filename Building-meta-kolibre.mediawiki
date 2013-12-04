@@ -61,7 +61,7 @@ From the setup-scripts directory run the following
 == Linux ==
 Move the image to the sd-card with the following command. Make sure the right output device is used. dd will erase everything on the output device.
 
- $ sudo dd if=Angstrom-console-image-eglibc-ipk-v2013.06-raspberrypi.rootfs.rpi-sdimg of=/dev/{YOUR_SD_CARD_READER} bs=1M
+ $ sudo dd if=Angstrom-kolibre-image-eglibc-ipk-v2013.06-raspberrypi.rootfs.rpi-sdimg of=/dev/{YOUR_SD_CARD_READER} bs=1M
 
 == Windows ==
 
