@@ -79,4 +79,18 @@ You can image a card without any additional software. Run:
 = Booting RPI =
 
 Insert the sd-card and the power cable to boot the RPI with the newly created sd-card. Username for the console image is "root" and the password is blank.
- 
+
+= Problem solving = 
+
+== Audio noise during playback with narrator ==
+
+The raspberry pi kernel from the dylan branch seem to have some issues with portaudio playback. The audio quality is much improved in newer kernels. To switch to a new kernel the following steps can be done.
+
+* Change branch in meta-raspberrypi from dylan to master.
+ This can be achieved by changing the meta-raspberry line in sources/layers.conf
+ meta-raspberrypi,git://github.com/djwillis/meta-raspberrypi.git,dylan,HEAD
+ to
+ meta-raspberrypi,git://github.com/djwillis/meta-raspberrypi.git,master,HEAD
+
+
+* Update all repositories with by typing ./oebb.sh update in setup-scripts root dir
