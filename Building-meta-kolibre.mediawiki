@@ -81,6 +81,9 @@ You can image a card without any additional software. Run:
 
 Insert the sd-card and the power cable to boot the RPI with the newly created sd-card. Username for the console image is "root" and the password is blank.
 
+To configure default settings for kolibre player you need to create a settings.ini on the boot partition.
+Further instructions can be found on this page: https://github.com/kolibre/meta-kolibre/wiki/Configuring-kolibre-set-top-image
+
 = Problem solving = 
 
 == Openembedded is complaining on dash ==
