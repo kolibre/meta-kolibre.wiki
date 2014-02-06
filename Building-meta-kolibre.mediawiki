@@ -86,6 +86,8 @@ Insert the sd-card and the power cable to boot the RPI with the newly created sd
 == Openembedded is complaining on dash ==
 The openembedded build environment only works with bash.
 
+To work around this issue call "sudo dpkg-reconfigure dash" and select No when it asks you to install dash as /bin/sh.
+
 This issue is described for Ubuntu and Debian here:
 http://www.openembedded.org/wiki/OEandYourDistro#Ubuntu
 
