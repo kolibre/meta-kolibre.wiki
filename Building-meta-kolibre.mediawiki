@@ -83,6 +83,12 @@ Insert the sd-card and the power cable to boot the RPI with the newly created sd
 
 = Problem solving = 
 
+== Openembedded is complaining on dash ==
+The openembedded build environment only works with bash.
+
+This issue is described for Ubuntu and Debian here:
+http://www.openembedded.org/wiki/OEandYourDistro#Ubuntu
+
 == Audio noise during playback with narrator on raspberry pi==
 
 The raspberry pi kernel from the dylan branch seem to have some issues with portaudio playback. The audio quality is much improved in newer kernels. To switch to a new kernel the following steps can be done.
