@@ -54,9 +54,8 @@ The meta-kolibre layer provides two additional images kolibre-image and kolibre-
 
 To build the kolibre set top image run the following from the setup-scripts:
 
-  $ . .environment-angstrom-v2013.06 
-  
-  $ bitbake kolibre-set-top-image
+ $ . environment-angstrom-v2013.06
+ $ bitbake kolibre-set-top-image
 
 
 = SD-CARD preparation instructions =
