@@ -56,7 +56,7 @@ To build the kolibre set top image run the following from the setup-scripts:
 
   $ . .environment-angstrom-v2013.06 
   
-  $ bitbake kolibre-image
+  $ bitbake kolibre-set-top-image
 
 
 = SD-CARD preparation instructions =
