@@ -50,7 +50,9 @@ Check out the meta-kolibre repository to your sources directory
  $ git clone https://github.com/kolibre/meta-kolibre.git
 
 == Building the kolibre image ==
-From the setup-scripts directory run the following 
+The meta-kolibre layer provides two additional images kolibre-image and kolibre-set-top-image. The koilbre image is a image containing the Kolibre packages. The kolibre-set-top-image is built to start the kolibre packages automatically on boot.
+
+To build the kolibre set top image run the following from the setup-scripts:
 
   $ . .environment-angstrom-v2013.06 
   
