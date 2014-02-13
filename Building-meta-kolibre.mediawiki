@@ -99,7 +99,7 @@ http://www.openembedded.org/wiki/OEandYourDistro#Ubuntu
 
 The raspberry pi kernel from the dylan branch seem to have some issues with portaudio playback. The audio quality is much improved in newer kernels. To switch to a new kernel the following steps can be done.
 
-* Change branch in meta-raspberrypi from dylan to master. Open file <code class="filename">sources/layers.conf</code> and change as branch for meta-raspberrypi layer as follows.
+* Change branch in meta-raspberrypi from dylan to master. Open file <code class="filename">sources/layers.txt</code> and change as branch for meta-raspberrypi layer as follows.
   - meta-raspberrypi,git://github.com/djwillis/meta-raspberrypi.git,dylan,HEAD
   + meta-raspberrypi,git://github.com/djwillis/meta-raspberrypi.git,master,HEAD
 
