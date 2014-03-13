@@ -6,4 +6,8 @@ Any relevant information missing? Send us an email at info@kolibre.org
 
 [Configure kolibre-set-top-image](https://github.com/kolibre/meta-kolibre/wiki/Configuring-kolibre-set-top-image)
 
+If you'd like to know more about the different Kolibre libraries, check the [Developer documentation](https://github.com/kolibre/libkolibre-builder/wiki/Developer-documentation)
+
+Missing a feature? Have a look at the [wish list](https://github.com/kolibre/Kolibre-KADOS/wiki/KADOS-wish-list) and suggest your own!
+
 More information about the Kolibre association and its activities is to be found at the [Kolibre homepage] (http://www.kolibre.org/en/home).
