@@ -1,4 +1,4 @@
-= Running an Angstrom kolibre-image on RPI (Quick start)=
+= Running an Angstrom kolibre-image on Raspberry Pi (Quick start)=
 
 ==Setting up the build environment==
 This setup has been tested on Debian Wheezy and Squeeze. But it will 
