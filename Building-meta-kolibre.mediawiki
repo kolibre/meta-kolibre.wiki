@@ -10,7 +10,7 @@ probably work on all linux distributions supported by openembedded.
   
   $ sudo apt-get install gawk wget git-core diffstat unzip texinfo \
        build-essential chrpath libsdl1.2-dev xterm uuid cvs bc vorbis-tools \
-       sox uuid-dev
+       sox espeak uuid-dev
   
   #####################################################
   # Building raspberry pi Ångström                    #
