@@ -1,1 +1,1 @@
-This wiki has been moved to [https://github.com/kolibre/setup-scripts/wiki](https://github.com/kolibre/setup-scripts/wiki)
+This wiki has been moved to [https://github.com/kolibre/angstrom-manifest/wiki](https://github.com/kolibre/angstrom-manifest/wiki)
